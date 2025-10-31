@@ -201,10 +201,9 @@ npm run preview
 Contributions are welcome. Please open an issue first to discuss what you would like to change.
 
 ## Author
-Name: Kumar Devashish
-
-Email ID: kumardevashish000@gmail.com
+Name: Ashutosh Sharan
 
 ## License
+
 
 This project is licensed under the terms of the MIT license.
