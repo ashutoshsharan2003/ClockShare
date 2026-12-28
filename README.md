@@ -1,6 +1,6 @@
 # Online CloakShare - FlashShare
 
-This project is a clipboard application that allows users to save text or upload files temporarily. The saved text or uploaded files are accessible via a unique code and can be set to be automatically deleted after a specified time.
+I built FlashShare to help users securely share notes, code snippets, and sensitive text without leaving a permanent copy on a server. Users can generate temporary links with customizable expiration times, after which the shared content is automatically deleted.
 
 ## Features
 
